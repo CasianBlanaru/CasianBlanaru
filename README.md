@@ -1,84 +1,57 @@
-<!-- ====================
-     GitHub Profile Banner
-==================== -->
+<!-- Profile README — maintained in the CasianBlanaru/CasianBlanaru repository -->
+
 <p align="center">
-  <img 
-    src="./assets/casianus.jpeg" 
-    alt="Casian Blanaru | GitHub Profile Banner" 
-  />
+  <img src="./assets/profile-banner.svg" alt="Casian Blanaru — Senior Full-Stack Developer at PixelCoda" width="100%" />
 </p>
 
-<!-- ====================
-     Name & Intro
-==================== -->
-<h1 align="center">Casian Blanaru</h1>
+<h1 align="center">Hi, I'm Casian Blanaru</h1>
+
 <p align="center">
-  <strong>Web Developer for Accessible, AI-Powered & Scalable Frontends and Backends</strong><br/>
-  <em>Vue · React · Next.js · TypeScript · Laravel · Tailwind · BITV 2.0 · AI Automation</em>
+  <strong>Senior Full-Stack Developer · React · TypeScript · Accessibility</strong>
+  <br />
+  I build accessible, maintainable and scalable web applications — from frontend architecture and design systems to APIs and deployment.
 </p>
 
-<hr/>
-
-<!-- ====================
-     Tech Stack & Tools
-==================== -->
-<h3 align="center">🛠️ My Tech Stack</h3>
-
-<table align="center" style="width: 100%; max-width: 1200px;">
-  <tr>
-    <td align="center" style="width: 50%;">
-      <strong>Frontend</strong><br/><br/>
-      <img src="./assets/icons/frontend.png" alt="Frontend Stack" style="width: 100%; max-width: 560px; box-shadow: 0 0 12px rgba(0,0,0,0.1); border-radius: 8px;"/>
-    </td>
-    <td align="center" style="width: 50%;">
-      <strong>Backend</strong><br/><br/>
-      <img src="./assets/icons/backend.png" alt="Backend Stack" style="width: 100%; max-width: 560px; box-shadow: 0 0 12px rgba(0,0,0,0.1); border-radius: 8px;"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" style="width: 50%;">
-      <strong>DevOps & Deployment</strong><br/><br/>
-      <img src="./assets/icons/devops.png" alt="DevOps Stack"  style="width: 100%; max-width: 560px; box-shadow: 0 0 12px rgba(0,0,0,0.1); border-radius: 8px;"/>
-    </td>
-    <td align="center" style="width: 50%;">
-      <strong>Tools & Platforms</strong><br/><br/>
-      <img src="./assets/icons/tools.png" alt="Tools & Platforms"  style="width: 100%; max-width: 560px; box-shadow: 0 0 12px rgba(0,0,0,0.1); border-radius: 8px;" />
-    </td>
-  </tr>
-</table>
-
-<hr/>
-
-<!-- ====================
-     Featured Projects
-==================== -->
-<h3 align="center">🚀 Featured Projects</h3>
 <p align="center">
-  <a href="https://pixelcoda.de" target="_blank">💼 pixelcoda.de</a> – Mein Entwicklerportfolio
+  <a href="https://pixelcoda.de">Portfolio</a> ·
+  <a href="https://de.linkedin.com/in/blanaru-casian-16698a66">LinkedIn</a> ·
+  <a href="mailto:casianusdesign@me.com">Email</a>
 </p>
 
-<hr/>
+---
 
-<!-- ====================
-     Connect With Me
-==================== -->
-<h3 align="center">🔗 Let's Connect</h3>
+## What I work on
+
+- **Frontend engineering:** React, Vue.js, Next.js, TypeScript and modern JavaScript.
+- **Design systems:** reusable components, consistent UI patterns and maintainable frontend architecture.
+- **Accessibility:** practical implementation with a focus on WCAG and BITV requirements.
+- **Backend & integrations:** Node.js, Laravel, REST APIs and CMS integrations.
+- **Performance:** Core Web Vitals, rendering strategy and frontend optimization.
+- **Delivery:** Git workflows, build tooling, Vite and deployment workflows.
+
+## Selected projects
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **CookieShield** | Open-source consent-management studio and companion API. | [Studio](https://cookie-shield-nine.vercel.app/) · [Backend](https://cookie-shield-backend-six.vercel.app/) · [Frontend repo](https://github.com/CasianBlanaru/CookieShield) · [Backend repo](https://github.com/CasianBlanaru/CookieShield-Backend) |
+| **PixelCoda WebCheck** | Website quality checks focused on performance, technical SEO and accessibility. | [Live app](https://pixel-coda-web-check.vercel.app/) · [Repository](https://github.com/CasianBlanaru/PixelCoda-WebCheck) |
+| **PixelCoda Creative Studio** | A modular creative workspace for interface concepts, components and motion. | [Live app](https://pixelcoda-creative-studio.vercel.app/) · [Repository](https://github.com/CasianBlanaru/pixelcoda-creative-studio) |
+| **PixelCoda** | My independent development portfolio and product work. | [pixelcoda.de](https://pixelcoda.de) |
+
+## Technology
+
 <p align="center">
-  <a href="https://de.linkedin.com/in/blanaru-casian-16698a66" target="_blank">
-    <img src="./assets/icons/LinkedIn-0077B5.svg" alt="LinkedIn" height="40"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:casianusdesign@me.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=react,vue,nextjs,ts,js,nodejs,laravel,php,html,css,tailwind,sass,vite,webpack,wordpress,git,github,linux&perline=9" alt="Technologies: React, Vue, Next.js, TypeScript, JavaScript, Node.js, Laravel, PHP, HTML, CSS, Tailwind, Sass, Vite, Webpack, WordPress, Git, GitHub and Linux" />
 </p>
 
-<hr/>
+## How I approach engineering
 
-<!-- ====================
-     GitHub Stats (optional)
-==================== -->
-<h3 align="center">📊 GitHub Stats</h3>
+I value clear architecture, thoughtful user experiences and code that remains understandable as products grow. Accessibility and performance are engineering requirements, not finishing touches. I enjoy working across the stack and collaborating with teams to turn complex requirements into practical solutions.
+
+---
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CasianBlanaru&show_icons=true&theme=radical&hide=contribs" alt="GitHub Stats"/>
+  <a href="https://pixelcoda.de"><strong>PixelCoda</strong></a> ·
+  <a href="https://github.com/CasianBlanaru">GitHub</a> ·
+  <a href="https://de.linkedin.com/in/blanaru-casian-16698a66">Let's connect</a>
 </p>
